@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajat Medical Store — License &amp; Pharmacy Information</title>
+  <meta name="description" content="Official pharmacy license details, registered pharmacist credentials, available medicines, and contact information for Rajat Medical Store." />
+  <meta name="theme-color" content="#ca232a" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <script>
+    try {
+      if (localStorage.getItem('rms_theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page-title-key="titleHome">
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
+
+  <!-- Header & Navigation Bar -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Go to Home">
+        <img src="assets/logo.svg" alt="" width="40" height="40" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-name" data-bind="store.name">Rajat Medical Store</span>
+          <span class="brand-sub" data-i18n="brandSub">Licensed Pharmacy</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li class="nav-item has-dropdown active">
+            <div class="nav-item-head">
+              <a href="index.html" class="nav-link" aria-current="page" data-i18n="navHome">Home</a>
+              <button type="button" class="nav-caret" aria-label="Toggle Home submenu" aria-expanded="false" aria-haspopup="true">
+                <svg class="chevron" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+            <ul class="dropdown-menu">
+              <li><a href="index.html" data-i18n="navHomeOverview">Overview</a></li>
+              <li><a href="index.html#quick-facts" data-i18n="navHomeFacts">Quick Compliance Facts</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <div class="nav-item-head">
+              <a href="#license" class="nav-link" data-i18n="navLicense">License Details</a>
+              <button type="button" class="nav-caret" aria-label="Toggle License Details submenu" aria-expanded="false" aria-haspopup="true">
+                <svg class="chevron" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+            <ul class="dropdown-menu">
+              <li><a href="#license" data-i18n="navLicenseRecord">Pharmacy License Record</a></li>
+              <li><a href="#license-note" data-i18n="navLicenseVerify">Verification Info</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <div class="nav-item-head">
+              <a href="#pharmacists" class="nav-link" data-i18n="navPharmacist">Registered Pharmacist</a>
+              <button type="button" class="nav-caret" aria-label="Toggle Registered Pharmacist submenu" aria-expanded="false" aria-haspopup="true">
+                <svg class="chevron" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+            <ul class="dropdown-menu">
+              <li><a href="#pharmacists" data-i18n="navPharmacistCurrent">Currently Appointed</a></li>
+              <li><a href="#pharmacist-note" data-i18n="navPharmacistVerify">Council Verification</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <div class="nav-item-head">
+              <a href="medicine.html" class="nav-link nav-link-single" data-i18n="navMedicine">Medicine</a>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <div class="nav-item-head">
+              <a href="contact.html" class="nav-link" data-i18n="navContact">Contact</a>
+              <button type="button" class="nav-caret" aria-label="Toggle Contact submenu" aria-expanded="false" aria-haspopup="true">
+                <svg class="chevron" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+            <ul class="dropdown-menu dropdown-menu-right">
+              <li><a href="contact.html#contact-address" data-i18n="navContactAddress">Premises Address</a></li>
+              <li><a href="contact.html#contact-hours" data-i18n="navContactHours">Business Hours</a></li>
+              <li><a href="contact.html#contact-inquiry" data-i18n="navContactEnquiry">Send an Enquiry</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language to Hindi" title="Switch language to Hindi">
+          <span class="lang-opt active" data-lang-opt="en">EN</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-opt" data-lang-opt="hi">हिं</span>
+        </button>
+
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-toggle"
+          id="mobileToggle"
+          data-i18n-aria="navToggleAria"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero / Overview Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z" />
+              <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span data-bind="store.name">Rajat Medical Store</span>
+          </p>
+          <h1 data-bind="store.heroTitle">Pharmacy License &amp; Registered Pharmacist Information</h1>
+          <p class="hero-lead" data-bind="store.heroLead">
+            Explore the official pharmacy license details, registered pharmacist credentials, available medicine stock, and regulatory information to ensure transparency, trust, and compliance with applicable government guidelines.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#license" data-i18n="heroCtaLicense">View License Details</a>
+            <a class="btn btn-outline" href="#pharmacists" data-i18n="heroCtaPharmacist">Pharmacist Details</a>
+            <a class="btn btn-subtle" href="medicine.html" data-i18n="heroCtaMedicine">Browse Medicines</a>
+          </div>
+          <p class="hero-meta">
+            <span data-i18n="heroMetaPrefix">Information last updated:</span>
+            <time id="heroLastUpdated" datetime="2026-12-24">24 Dec 2026</time>
+          </p>
+        </div>
+
+        <aside class="hero-panel hero-panel-reveal" id="quick-facts" tabindex="0" aria-label="Pharmacy verification summary — hover or focus to view store photo">
+          <!-- Store photo layer sits underneath the details layer -->
+          <div class="hero-photo-layer">
+            <img id="storePhotoImg" class="hero-photo-img" src="" alt="" decoding="async" hidden />
+            <div id="storePhotoPlaceholder" class="hero-photo-placeholder">
+              <div class="placeholder-frame">
+                <span class="placeholder-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                    <circle cx="12" cy="13" r="4" />
+                  </svg>
+                </span>
+                <strong data-i18n="photoPlaceholderTitle">Add Your Store Photo</strong>
+                <span data-i18n="photoPlaceholderDesc">Save an image (e.g. assets/store.jpg) and set storeImage inside data.js.</span>
+              </div>
+            </div>
+            <div class="hero-photo-caption">
+              <span class="hero-photo-badge" data-i18n="photoBadge">Store Front</span>
+              <strong data-bind="store.name">Rajat Medical Store</strong>
+              <span id="storePhotoCaptionAddress"></span>
+            </div>
+          </div>
+
+          <!-- Toggle button for touch screens and quick click peeking -->
+          <button type="button" class="photo-peek-btn" id="photoPeekBtn" aria-pressed="false" aria-controls="quick-facts">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+              <circle cx="12" cy="13" r="4" />
+            </svg>
+            <span id="photoPeekLabel" data-i18n="showPhoto">Show photo</span>
+          </button>
+
+          <!-- Default visible compliance details layer -->
+          <div class="hero-details-layer">
+            <div class="hero-panel-top">
+              <img src="assets/logo.svg" alt="" width="56" height="56" class="hero-logo" />
+              <div>
+                <h2 data-bind="store.name">Rajat Medical Store</h2>
+                <span class="verified-label" data-i18n="activeProfile">Active Compliance Profile</span>
+              </div>
+            </div>
+
+            <ul class="hero-facts" id="heroFactsList">
+              <!-- Populated from data.js -->
+            </ul>
+
+            <div class="photo-hint-row" aria-hidden="true">
+              <span class="photo-hint-label">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                  <circle cx="12" cy="13" r="4" />
+                </svg>
+                <span data-i18n="hoverPhotoHint">Hover to view store photo</span>
+              </span>
+              <span>&rarr;</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Block 1: Single Pharmacy License Details Box -->
+    <section class="section cv-section" id="license" aria-labelledby="license-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="licenseKicker">Official Records</span>
+          <h2 id="license-heading" data-i18n="licenseHeading">Pharmacy License Details</h2>
+          <p data-i18n="licenseSub">Complete Drugs &amp; Cosmetic license numbers, holder details, premises address, issuing authority, and validity dates.</p>
+        </div>
+
+        <div class="license-grid" id="licenseList">
+          <!-- Populated from data.js (single box) -->
+        </div>
+
+        <div class="note-box" id="license-note">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 10v6M12 7h.01" stroke-linecap="round" />
+          </svg>
+          <p data-i18n="licenseNote">To verify this license independently, you may contact the issuing authority named above or the pharmacy directly.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Block 2: Full Registered Pharmacist Details -->
+    <section class="section section-alt cv-section" id="pharmacists" aria-labelledby="pharmacists-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="pharmacistKicker">Qualified Supervision</span>
+          <h2 id="pharmacists-heading" data-i18n="pharmacistHeading">Registered Pharmacist Details</h2>
+          <p>
+            <span data-i18n="pharmacistSubPrefix">Only pharmacists whose appointment is currently active at</span>
+            <strong data-bind="store.name">Rajat Medical Store</strong>
+            <span data-i18n="pharmacistSubSuffix">are listed below.</span>
+          </p>
+        </div>
+
+        <div class="pharmacist-list" id="pharmacistList">
+          <!-- Populated from data.js -->
+        </div>
+
+        <div class="note-box" id="pharmacist-note">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 10v6M12 7h.01" stroke-linecap="round" />
+          </svg>
+          <p data-i18n="pharmacistNote">Registration details can be verified with the State Pharmacy Council or registration authority shown on each profile.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Hours & Quick Contact Strip -->
+    <section class="section cv-section" aria-labelledby="home-hours-heading">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <span class="section-kicker" data-i18n="hoursKicker">At a Glance</span>
+            <h2 id="home-hours-heading" data-i18n="hoursHeading">Hours &amp; Premises</h2>
+            <p data-i18n="hoursSub">Quick access to opening times and pharmacy contact details.</p>
+          </div>
+          <a class="btn btn-primary" href="contact.html#contact-inquiry" data-i18n="hoursCta">Send an Enquiry &rarr;</a>
+        </div>
+
+        <div class="hours-strip">
+          <div class="hours-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="labelBusinessHours">Business Hours</h3>
+              <p data-bind="store.businessHours">Mon–Sat: 8:00 AM – 10:00 PM</p>
+              <p class="muted-line" data-bind="store.sundayHours">Sun: Closed</p>
+            </div>
+          </div>
+
+          <div class="hours-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 21s-7-5.7-7-11a7 7 0 1114 0c0 5.3-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="labelLocation">Location</h3>
+              <p id="homeAddressText"></p>
+            </div>
+          </div>
+
+          <div class="hours-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.9v3a2 2 0 01-2.2 2A19.8 19.8 0 013.1 5.2 2 2 0 015 3h3a2 2 0 012 1.7c.1 1 .4 2 .8 2.9a2 2 0 01-.5 2.1L9 11a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c.9.4 1.9.7 2.9.8a2 2 0 011.7 2z" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="labelPhoneEmail">Phone &amp; Email</h3>
+              <p><a id="homePhoneLink" href="tel:+919000000000" data-bind="store.phone">+91 90000 00000</a></p>
+              <p class="muted-line"><a id="homeEmailLink" href="mailto:" data-bind="store.email"></a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer cv-section">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-row">
+            <img src="assets/logo.svg" alt="" width="36" height="36" class="brand-logo" />
+            <span class="footer-brand" data-bind="store.name">Rajat Medical Store</span>
+          </div>
+          <p class="footer-muted" data-bind="store.aboutSummary">
+            Providing prescribed medicines and essential healthcare products under duly licensed pharmacy facilities and registered pharmacist supervision.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h2 data-i18n="footerQuickLinks">Quick links</h2>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="navHome">Home</a></li>
+            <li><a href="#license" data-i18n="navLicense">License Details</a></li>
+            <li><a href="#pharmacists" data-i18n="navPharmacist">Registered Pharmacists</a></li>
+            <li><a href="medicine.html" data-i18n="navMedicine">Medicines</a></li>
+            <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 data-i18n="footerLicenseInfo">License information</h2>
+          <p class="footer-label" data-i18n="footerLicenseNo">License No.</p>
+          <p class="footer-strong" id="footerLicenseNo">RLF20XX2026000001</p>
+          <p class="footer-action"><a href="#license" data-i18n="footerViewLicense">View license details &rarr;</a></p>
+          <p class="footer-action"><a href="#pharmacists" data-i18n="footerViewPharmacist">Pharmacist information &rarr;</a></p>
+        </div>
+
+        <div class="footer-col">
+          <h2 data-i18n="footerContact">Contact</h2>
+          <address class="footer-muted" id="footerAddress"></address>
+          <p class="footer-muted footer-hours" data-bind="store.businessHours">Mon–Sat: 8:00 AM – 10:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 10v6M12 7h.01" stroke-linecap="round" />
+        </svg>
+        <p data-i18n="footerDisclaimer">Information displayed on this website is maintained by the pharmacy. Visitors may contact the pharmacy or relevant licensing authority for further verification.</p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> <span data-bind="store.name">Rajat Medical Store</span>. <span data-i18n="footerRights">All rights reserved.</span></span>
+        <span><span data-i18n="footerUpdated">Information last updated:</span> <time id="footerLastUpdated" datetime="2026-12-24">24 Dec 2026</time></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
